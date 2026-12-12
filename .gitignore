@@ -1,0 +1,15 @@
+# Python cache and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Local tools and generated model assets
+.vscode/
+*.task
+
+# OS files
+.DS_Store
+Thumbs.db
+
