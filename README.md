@@ -99,9 +99,32 @@ Keep both hands visible and use steady, even lighting. The on-screen **PINCH ACT
 - **Package installation fails:** Confirm that VS Code opened this project folder and that its selected Python interpreter matches the environment where packages were installed.
 - **Image path fails:** Use a valid image path in quotes, such as `python main.py "C:\Users\YourName\Pictures\sample.jpg"`.
 
+## Hand-gesture video player
+
+The separate `video_player.py` program controls a local video with one hand. Hold the gesture briefly for it to register:
+
+| Gesture | Result |
+| --- | --- |
+| Raise index and middle fingers (2 fingers) | Play |
+| Raise all 5 fingers | Pause |
+
+Run it with a video file:
+
+```powershell
+python video_player.py "C:\path\to\your\video.mp4"
+```
+
+Choose another webcam if needed:
+
+```powershell
+python video_player.py "C:\path\to\your\video.mp4" --camera 1
+```
+
+The video plays at its recorded frame rate and loops when it reaches the end. Press **Q** or **Esc** to quit.
+
 ## Project scope
 
-This is a learning demo for webcam input, hand landmarks, gesture recognition, and image transformations. It is not an industrial inspection or production-control system.
+This is a learning demo for webcam input, hand landmarks, gesture recognition, image transformations, and local video control. It is not an industrial inspection or production-control system.
 
 ## Acknowledgements
 
